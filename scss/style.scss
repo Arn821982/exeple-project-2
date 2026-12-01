@@ -1,0 +1,23 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/_variables.scss";
+@import "global/_normalize.scss";
+@import "global/_mixins.scss";
+@import "global/_reboot.scss";
+@import "global/_visually-hidden.scss";
+@import "global/_fonts.scss";
+@import "global/_container.scss";
+
+/* Blocks */
+/* ------------------------------------ */
+
+@import "blocks/_header.scss";
+@import "blocks/_main-nav.scss";
+@import "blocks/_breadcrumbs.scss";
+@import "blocks/_categories.scss";
+@import "blocks/_page-news.scss";
+@import "blocks/_hot-news.scss";
+@import "blocks/_news-card.scss";
+@import "blocks/_subscribe-banner.scss";
+@import "blocks/_socials.scss";
+@import "blocks/_footer.scss";

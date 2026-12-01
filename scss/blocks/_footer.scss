@@ -1,0 +1,72 @@
+.footer {
+  margin: 0;
+  padding: 24px 0;
+  background: #29539B;
+
+
+  &__content {
+    display: flex;
+    align-items: center;
+    
+    @include vp-767 {
+    display: flex;
+    flex-direction: column;
+   }
+  }
+  &__logo-link {
+    width: 60px;
+    height: 60px;
+    margin-right: 170px;
+
+    @include vp-767 {
+    margin: 0 0 40px;
+   }
+ }
+  &__nav-list {
+    display: grid;
+   column-gap: 10px;
+   list-style: none;
+   grid-template-columns: repeat(3, 1fr);
+   margin: 0;
+   padding: 0;
+
+   @include vp-767 {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 0 44px;
+    column-gap: 50px;
+   }
+ }
+   &__nav-item {
+    margin: 0 0 6px;
+    width: 100px;
+    }
+
+  &__nav-link {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    margin: 0 0 6px;
+   }
+
+  &__connection {
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+    margin-left: auto;
+
+    @include vp-767 {
+    margin: 0 ;
+  }
+}
+  &__copyright {
+   font-weight: 400;
+   font-size: 12px;
+   line-height: 16px;
+    color: #FFFFFF;
+    margin: 0;
+  }
+
+}

@@ -1,0 +1,24 @@
+.socials {
+  width: 100%;
+  max-width: 200px;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-end;
+
+  &__link {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid $color-white;
+    align-items: center;
+    justify-content: center;
+  }
+  
+    &__link-icon {
+      flex-shrink: 0;
+    }
+}

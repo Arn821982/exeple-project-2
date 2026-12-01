@@ -1,0 +1,53 @@
+.news-card {
+    border-radius: 15px;
+    width: 100%;
+    background-color: $color-solitude;
+    padding: 20px;
+   
+
+
+
+ &__info {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 0 0 16px;
+
+  @include vp-767 {
+    gap: 8px;
+  }  
+ }
+
+  &__info-inner {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__info-text {
+    font-size: 13px;
+    line-height: 16px;
+    font-weight: 500;
+    color: $color-storm-grey;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0 0 16px;
+
+   @include vp-767 {
+    font-size: 16px;
+    line-height: 20px;
+   }  
+  }
+
+  &__description {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    margin: 0;
+  }
+
+}
